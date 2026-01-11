@@ -1,4 +1,5 @@
 import Home from './Home';
+import Library from './Library';
 import Profile from './Profile';
-
-export { Home, Profile };
+import Search from './Search';
+export { Home, Library, Profile, Search };
